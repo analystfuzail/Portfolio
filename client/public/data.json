@@ -1,0 +1,78 @@
+{
+  "profile": {
+    "name": "MOHD FUZAIL",
+    "location": "Bangalore, Karnataka",
+    "phone": "+919935414933",
+    "email": "erfuzail01@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/analystfuzail/",
+    "github": "https://github.com/mohdfuzail886/",
+    "portfolio": "",
+    "image": "/profile.jpg",
+    "summary": "BTech graduate with strong expertise in SQL, Power BI, Advanced Excel, and Python, specializing in data analysis, automation, and AI/ML. Skilled at building dashboards, reports, and predictive models to deliver actionable insights. Passionate about leveraging analytics, automation, and emerging technologies to optimize business processes, improve decision-making, and drive data-driven innovation."
+  },
+  "skills": [
+    "Python (Pandas, NumPy, Matplotlib)",
+    "C",
+    "C++",
+    "MySQL",
+    "MSSQL Server",
+    "Google Sheets",
+    "Advanced Excel",
+    "Power BI (Data Modelling, Advanced DAX, Power BI service)",
+    "Jupiter Notebook",
+    "Google Collab",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Machine Learning Basics",
+    "Generative AI",
+    "Copilot",
+    "ChatGPT / OpenAI APIs",
+    "Data Storytelling",
+    "Analytical Thinking",
+    "Problem-Solving",
+    "Requirement Gathering"
+  ],
+  "projects": [
+    {
+      "title": "Blinkit Store Sales Data Analysis",
+      "techStack": ["SQL", "Power BI", "Excel"],
+      "description": "Performed end-to-end sales data analysis for Blinkit using a dataset of over 8,500 records to identify key performance trends and sales drivers. Improved data consistency by 100%, enabling accurate KPI calculations and reliable business reporting. Developed over 10 key performance metrics such as Total Sales, Average Sales, Items Sold, and Customer Ratings using SQL aggregate functions. Enabled performance tracking and comparative analysis across 8+ store locations, supporting data-driven decision-making for business strategy. Built dynamic dashboards in Power BI and Excel, visualizing trends and highlighting the top 5 profitable item types to support strategic decision-making.",
+      "github": "https://github.com/mohdfuzail886/-Blinkit-Store-Sales-Data-Analysis"
+    },
+    {
+      "title": "Risk Analytics & Banking Dashboard",
+      "techStack": ["SQL", "Power BI", "Excel"],
+      "description": "Analyzed a banking dataset of over 10,000 customers to evaluate loan behavior and minimize lending risks through risk segmentation. Created a multi-page Power BI dashboard (Loan, Deposit, Summary) featuring 15+ KPIs, improving stakeholder visibility into financial performance. Applied correlation analysis and income-based segmentation, improving risk profiling accuracy by 20% and enabling data-driven decisions.",
+      "github": "https://github.com/mohdfuzail886/Risk-Analytics---Banking-Dashboard-Project"
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Technology (Computer Science & Engineering)",
+    "institution": "Presidency University, Bengaluru.",
+    "year": "2024",
+    "gpa": "8.4 / 10"
+  },
+  "certifications": [
+    {
+      "name": "IBM Data Analyst Professional Certificate",
+      "issuer": "Coursera",
+      "year": "2025",
+      "description": "Covered Python, SQL, Data Visualization, and Excel-based analytics."
+    },
+    {
+      "name": "SQL(Advanced) Hacker rank Certificate",
+      "issuer": "HackerRank",
+      "year": "",
+      "description": "Solved 150+ SQL problems across Easy to Hard levels; demonstrated advanced SQL proficiency and query optimization."
+    }
+    
+  ],
+  "contact": {
+    "email": "erfuzail01@gmail.com",
+    "phone": "+919935414933",
+    "location": "Bangalore, Karnataka",
+    "linkedin": "https://www.linkedin.com/in/analystfuzail/",
+    "github": "https://github.com/mohdfuzail886/"
+  }
+}
